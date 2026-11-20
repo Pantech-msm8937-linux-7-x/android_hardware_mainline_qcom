@@ -9,5 +9,5 @@ cc_binary {
         "storage.c",
         "util.c",
     ],
-    shared_libs: ["libqrtr"],
+    static_libs: ["libqrtr"],
 }
