@@ -5,5 +5,5 @@ cc_binary {
         "tqftpserv.c",
         "translate.c",
     ],
-    shared_libs: ["libqrtr"],
+    static_libs: ["libqrtr"],
 }
