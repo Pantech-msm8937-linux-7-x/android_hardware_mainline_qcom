@@ -6,4 +6,6 @@ cc_binary {
         "translate.c",
     ],
     static_libs: ["libqrtr"],
+    // Android 12 still warns about unused parameters by default
+    cflags: ["-Wno-unused-parameter"],
 }
